@@ -574,6 +574,86 @@ header.desktop {
     color: #516072;
 }
 
+#integrations {
+    padding-top: 60px;
+    padding-bottom: 60px;
+    background: radial-gradient(60% 90% at 50% 45%, #1E1B4B 0%, #020617 100%);
+}
+
+#integrations .chip {
+    justify-content: center;
+}
+
+#integrations .title {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+#integrations .title-desc {
+    text-align: center;
+}
+
+.integrations-flow {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto 40px;
+    overflow: visible;
+}
+
+.integrations-flow--wide {
+    display: none;
+    max-width: 1040px;
+}
+
+.integrations-flow .int-line {
+    fill: none;
+    stroke-width: 2;
+    opacity: .7;
+}
+
+.integrations-flow .int-core,
+.integrations-flow .int-badge {
+    fill: #FFFFFF;
+}
+
+.integrations-flow .int-core {
+    stroke-width: 2;
+}
+
+.integrations-flow .int-badge {
+    stroke: #FFFFFF33;
+    filter: drop-shadow(0 0 12px #7C5CFC40);
+}
+
+.integrations-flow .int-name {
+    font-family: var(--font-primary);
+    font-weight: 500;
+    font-size: 12px;
+    fill: #E2E8F0;
+}
+
+.integrations-flow--wide .int-name {
+    font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .integrations-flow .int-token {
+        display: none;
+    }
+}
+
+@media (min-width: 900px) {
+    .integrations-flow--narrow {
+        display: none;
+    }
+
+    .integrations-flow--wide {
+        display: block;
+    }
+}
+
 #cases {
     padding-top: 60px;
     padding-bottom: 60px;
@@ -1608,6 +1688,15 @@ form button svg {
         height: 50%;
     }
 
+    #integrations {
+        padding-top: 96px;
+        padding-bottom: 96px;
+    }
+
+    #integrations .integrations-flow {
+        margin-bottom: 48px;
+    }
+
     #cases .cards {
         justify-content: space-between;
     }
@@ -2062,5 +2151,34 @@ form button svg {
     .links ul {
         display: flex;
         gap: 32px;
+    }
+}
+
+/* Seven menu links, longer in German: below 1280 px they don't fit beside the logo and EN / DE, so the menu stays
+   behind the menu button there, and up to 1599 px the links sit closer. */
+@media (min-width: 1200px) and (max-width: 1279px) {
+    .links,
+    .control {
+        display: none;
+    }
+
+    header.desktop .hamb-btn {
+        display: block;
+    }
+}
+
+@media (min-width: 1280px) and (max-width: 1439px) {
+    .links ul {
+        gap: 12px;
+    }
+
+    .links a {
+        font-size: 14px;
+    }
+}
+
+@media (min-width: 1440px) and (max-width: 1599px) {
+    .links ul {
+        gap: 24px;
     }
 }

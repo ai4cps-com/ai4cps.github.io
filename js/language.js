@@ -5,6 +5,7 @@ const translations = {
         /* Nav */
         solutions: "Solutions",
         platform: "AI4CPS Platform",
+        integrationsLink: "Integrations",
         useCases: "Use Cases",
         ourApproach: "Our Approach",
         team: "Team",
@@ -56,6 +57,11 @@ const translations = {
         turnDataDesc: "Our advanced algorithms learn system behavior behavior and extract meaningful patterns and insights from diverse data sources.",
         betterDecisions: "Make better operational decisions",
         betterDecisionsDesc: "Get relevant, actionable insights to make faster, better-informed decisions about system operation and performance.",
+
+        /* Integrations */
+        integrationsLabel: "INTEGRATIONS",
+        ourIntegrations: "Our Integrations",
+        moreIntegrations: "And we are working on more integrations.",
 
         /* Use cases */
         useCasesLabel: "USE CASES",
@@ -158,6 +164,7 @@ const translations = {
         /* Nav */
         solutions: "Lösungen",
         platform: "AI4CPS Plattform",
+        integrationsLink: "Integrationen",
         useCases: "Anwendungsfälle",
         ourApproach: "Unser Ansatz",
         team: "Team",
@@ -209,6 +216,11 @@ const translations = {
         turnDataDesc: "Unsere hochentwickelten Algorithmen lernen das Systemverhalten und extrahieren aussagekräftige Muster sowie Erkenntnisse aus vielfältigen Datenquellen.",
         betterDecisions: "Treffen Sie bessere operative Entscheidungen",
         betterDecisionsDesc: "Erhalten Sie relevante, umsetzbare Erkenntnisse, um schnellere und fundiertere Entscheidungen über Systembetrieb und -leistung zu treffen.",
+
+        /* Integrations */
+        integrationsLabel: "INTEGRATIONEN",
+        ourIntegrations: "Unsere Integrationen",
+        moreIntegrations: "Und wir arbeiten an weiteren Integrationen.",
 
         /* Use cases */
         useCasesLabel: "ANWENDUNGSFÄLLE",
