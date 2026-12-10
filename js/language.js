@@ -61,7 +61,7 @@ const translations = {
         /* Integrations */
         integrationsLabel: "INTEGRATIONS",
         ourIntegrations: "Our Integrations",
-        moreIntegrations: "And we are working on more integrations.",
+        moreIntegrations: "Seamlessly link your workflow. More integrations coming soon.",
 
         /* Use cases */
         useCasesLabel: "USE CASES",
@@ -220,7 +220,7 @@ const translations = {
         /* Integrations */
         integrationsLabel: "INTEGRATIONEN",
         ourIntegrations: "Unsere Integrationen",
-        moreIntegrations: "Und wir arbeiten an weiteren Integrationen.",
+        moreIntegrations: "Verbinden Sie Ihre Arbeitsabläufe nahtlos. Weitere Integrationen folgen in Kürze.",
 
         /* Use cases */
         useCasesLabel: "ANWENDUNGSFÄLLE",

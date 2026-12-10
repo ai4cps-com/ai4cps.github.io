@@ -577,7 +577,7 @@ header.desktop {
 #integrations {
     padding-top: 60px;
     padding-bottom: 60px;
-    background: radial-gradient(60% 90% at 50% 45%, #1E1B4B 0%, #020617 100%);
+    background: radial-gradient(60% 90% at 50% 60%, #1E1B4B 0%, #020617 100%);
 }
 
 #integrations .chip {
@@ -585,11 +585,12 @@ header.desktop {
 }
 
 #integrations .title {
-    margin-bottom: 40px;
+    margin-bottom: 16px;
     text-align: center;
 }
 
 #integrations .title-desc {
+    margin-bottom: 40px;
     text-align: center;
 }
 
@@ -598,7 +599,7 @@ header.desktop {
     width: 100%;
     max-width: 420px;
     height: auto;
-    margin: 0 auto 40px;
+    margin: 0 auto;
     overflow: visible;
 }
 
@@ -609,38 +610,72 @@ header.desktop {
 
 .integrations-flow .int-line {
     fill: none;
-    stroke-width: 2;
-    opacity: .7;
+    stroke-width: 1.2;
+    stroke-dasharray: 2 7;
+    opacity: .5;
+    animation: int-line-drift 6s linear infinite;
 }
 
-.integrations-flow .int-core,
-.integrations-flow .int-badge {
-    fill: #FFFFFF;
+.integrations-flow .int-ring {
+    fill: #7C5CFC;
+    fill-opacity: .06;
+    stroke: #FFFFFF14;
+    animation: int-ring-breathe 6s ease-in-out infinite alternate;
+}
+
+.integrations-flow .int-ring--2 {
+    animation-delay: -2s;
+}
+
+.integrations-flow .int-ring--3 {
+    animation-delay: -4s;
 }
 
 .integrations-flow .int-core {
-    stroke-width: 2;
+    stroke-width: 1.5;
 }
 
 .integrations-flow .int-badge {
-    stroke: #FFFFFF33;
-    filter: drop-shadow(0 0 12px #7C5CFC40);
+    fill: #FFFFFF;
+    filter: drop-shadow(0 0 16px #7C5CFC73);
 }
 
 .integrations-flow .int-name {
     font-family: var(--font-primary);
     font-weight: 500;
-    font-size: 12px;
+    font-size: 11px;
     fill: #E2E8F0;
+    paint-order: stroke;
+    stroke: #0D1230;
+    stroke-width: 4px;
+    stroke-linejoin: round;
 }
 
 .integrations-flow--wide .int-name {
-    font-size: 14px;
+    font-size: 13px;
+}
+
+/* the dashes drift towards AI4CPS, the rings glow softly in and out */
+@keyframes int-line-drift {
+    to {
+        stroke-dashoffset: -18;
+    }
+}
+
+@keyframes int-ring-breathe {
+    to {
+        opacity: .4;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .integrations-flow .int-token {
         display: none;
+    }
+
+    .integrations-flow .int-line,
+    .integrations-flow .int-ring {
+        animation: none;
     }
 }
 
@@ -1693,7 +1728,7 @@ form button svg {
         padding-bottom: 96px;
     }
 
-    #integrations .integrations-flow {
+    #integrations .title-desc {
         margin-bottom: 48px;
     }
 
