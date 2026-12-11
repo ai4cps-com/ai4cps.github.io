@@ -60,8 +60,8 @@ const translations = {
 
         /* Integrations */
         integrationsLabel: "INTEGRATIONS",
-        ourIntegrations: "Our Integrations",
-        moreIntegrations: "Seamlessly link your workflow. More integrations coming soon.",
+        ourIntegrations: "Connect your stack",
+        moreIntegrations: "Sync data automatically across Microsoft, Siemens, and your core tools.",
 
         /* Use cases */
         useCasesLabel: "USE CASES",
@@ -219,8 +219,8 @@ const translations = {
 
         /* Integrations */
         integrationsLabel: "INTEGRATIONEN",
-        ourIntegrations: "Unsere Integrationen",
-        moreIntegrations: "Verbinden Sie Ihre Arbeitsabläufe nahtlos. Weitere Integrationen folgen in Kürze.",
+        ourIntegrations: "Verbinden Sie Ihre Systeme",
+        moreIntegrations: "Synchronisieren Sie Daten automatisch zwischen Microsoft, Siemens und Ihren zentralen Tools.",
 
         /* Use cases */
         useCasesLabel: "ANWENDUNGSFÄLLE",
